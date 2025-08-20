@@ -15,7 +15,7 @@ export const useProtectedRoute = () => {
     if (loading) return; 
 
     if (!token && !publicRoutes.includes(pathname)) {
-      router.replace('/login');
+      // router.replace('/login');
     }
   }, [token, loading, pathname, router]);
 

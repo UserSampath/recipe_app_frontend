@@ -81,7 +81,7 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
     await validateToken(newToken);
     console.log('user', newUser);
     
-      router.push('/home');
+      // router.push('/home');
     
   };
 
@@ -89,7 +89,7 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
     localStorage.removeItem('token');
     setUser(null);
     setToken(null);
-    router.push('/login');
+    // router.push('/login');
   };
 
   return (
